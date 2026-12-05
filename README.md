@@ -23,3 +23,6 @@ Tata letak lembar ada di kode (konstanta W, H, CP, fungsi bp). Penanda: 4 kotak 
 
 ## Penilaian (bisa diubah di fungsi pq)
 PG = 1 jika tepat. MCMA = 1 hanya jika semua pilihan tepat. Benar/Salah = 1/4 per pernyataan yang tepat.
+
+## Mode LJK sekolah (uji coba)
+Pengaturan → Jenis Ujian → Format lembar: LJK sekolah (30 soal). Foto seluruh halaman: kotak Bagian A, tabel B, dan tabel C harus terlihat. Bagian A dan B dibaca otomatis; Bagian C (tulisan B/S) diisi manual dengan ketukan (semua ditandai cek). Isian singkat tidak dibaca.
